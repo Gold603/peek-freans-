@@ -1,0 +1,8 @@
+{
+  "name": "Peek Freans Cookie Outlet",
+  "description": "Authentic Peek Freans outlet experience in East York, Toronto. Explore bulk cookie savings, fresh batches, and everyday discounts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
